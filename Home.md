@@ -1,3 +1,5 @@
+I am trying to get a timer to start when the first checkbox is checked and then end when the following one is checked.  And then I would like to get the total time it took to complete the task to appear after the checkbox.  
+
 Here is my HTML
 <body>
     <h1>
